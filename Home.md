@@ -1,1 +1,1 @@
-Welcome to the PHP Note Wiki!
+Welcome to the PHP note wiki!
